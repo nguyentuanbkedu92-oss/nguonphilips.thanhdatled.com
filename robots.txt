@@ -1,4 +1,5 @@
 User-agent: *
-Allow: /
+Disallow:
+Disallow: /private/
 
 Sitemap: https://nguonphilips.thanhdatled.com/sitemap.xml
